@@ -1,0 +1,6 @@
+{
+  "name": "KinetikKit",
+  "description": "Free browser-local daily utility studio across 12 categories — Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, and Media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
